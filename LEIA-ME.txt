@@ -1,0 +1,1 @@
+Abra index.html para visualizar. Para publicar no GitHub Pages, envie index.html, style.css, script.js e a pasta assets para a raiz do repositório. Em Settings > Pages, selecione Deploy from a branch, main, / (root). Os links de WhatsApp e Instagram estão configurados no HTML.
